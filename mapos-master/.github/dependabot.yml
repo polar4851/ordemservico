@@ -1,0 +1,110 @@
+version: 2
+
+updates:
+  # Ações do GitHub usadas nos workflows. As tags @v4, @v11 e @v2 são major
+  # tags, então o Dependabot abre PR no mesmo major e eu reviso a mudança antes
+  # do merge.
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '06:00'
+      timezone: 'America/Sao_Paulo'
+    open-pull-requests-limit: 5
+    labels:
+      - 'dependencies'
+      - 'ci'
+    commit-message:
+      prefix: 'ci'
+    groups:
+      actions-stale:
+        patterns:
+          - 'actions/stale'
+      actions-checkout:
+        patterns:
+          - 'actions/checkout'
+      actions-setup-node:
+        patterns:
+          - 'actions/setup-node'
+      actions-setup-php:
+        patterns:
+          - 'shivammathur/setup-php'
+      actions-gh-release:
+        patterns:
+          - 'softprops/action-gh-release'
+
+  # Dependências do Composer, com o lock commitado. O groups por tipo deixa as
+  # atualizações de uma mesma família irem juntas, que é como se reviewa.
+  - package-ecosystem: 'composer'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '06:00'
+      timezone: 'America/Sao_Paulo'
+    open-pull-requests-limit: 5
+    labels:
+      - 'dependencies'
+      - 'php'
+    commit-message:
+      prefix: 'fix'
+    # Minor e patch juntos: no Composer, uma minor de uma dependência de
+    # produção costuma puxar patch de várias outras via constraint.
+    groups:
+      dev-dependencies:
+        dependency-type: 'development'
+      phpstan:
+        patterns:
+          - 'phpstan/phpstan'
+      phpunit:
+        patterns:
+          - 'phpunit/phpunit'
+      php-cs-fixer:
+        patterns:
+          - 'friendsofphp/php-cs-fixer'
+      security:
+        update-types:
+          - 'patch'
+        patterns:
+          - '!friendsofphp/php-cs-fixer'
+          - '!phpstan/phpstan'
+          - '!phpunit/phpunit'
+          - '!fakerphp/faker'
+
+  # Dependências do npm (package.json e package-lock.json, versões exatas). Só o
+  # build usa: ele gera assets/dist e assets/vendor, que são commitados. Dois
+  # grupos, para a semana trazer no máximo dois PRs: as ferramentas de build
+  # (Tailwind, svgo, lightningcss, resvg) e as bibliotecas de navegador que o
+  # scripts/build-vendor.mjs copia para assets/vendor (Chart.js, FullCalendar,
+  # Lucide, Scalar e as fontes). Major entra no grupo: tailwindcss com
+  # @tailwindcss/cli, e fullcalendar com @fullcalendar/core, sobem juntos.
+  #
+  # Os grupos valem só para atualização de versão. Atualização de segurança
+  # (dependabot_security_updates) continua vindo em PR própria, por pacote.
+  #
+  # O Dependabot não roda "npm run build": o PR dele muda só o package.json e o
+  # package-lock.json, então assets/dist e assets/vendor ficam velhos. No job
+  # "Build de CSS" do ci.yml, o passo "Verifica se o CSS compilado foi
+  # commitado" falha quando o build muda algum .css; ele não olha assets/vendor
+  # (JS, fontes, sprite), então PR de biblioteca passa verde com o vendor velho.
+  # Em todo PR do npm, antes do merge: na branch dele, "npm ci && npm run build"
+  # e commitar o que mudar (assets/dist, assets/vendor, install/assets/css).
+  - package-ecosystem: 'npm'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '06:00'
+      timezone: 'America/Sao_Paulo'
+    open-pull-requests-limit: 5
+    labels:
+      - 'dependencies'
+      - 'build'
+    commit-message:
+      prefix: 'build'
+    groups:
+      build-tools:
+        dependency-type: 'development'
+      vendor-libs:
+        dependency-type: 'production'
