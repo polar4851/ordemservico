@@ -17,7 +17,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= e(layoutTitulo($layout['breadcrumb'], (string) ($configuration['app_name'] ?: 'Map-OS'))) ?></title>
+  <title><?= e(layoutTitulo($layout['breadcrumb'], (string) ($configuration['app_name'] ?: 'Magestá Digital'))) ?></title>
   <meta name="csrf-token-name" content="<?= e(config_item('csrf_token_name')) ?>">
   <meta name="csrf-cookie-name" content="<?= e(config_item('csrf_cookie_name')) ?>">
   <meta name="base-url" content="<?= e(base_url()) ?>">
@@ -27,7 +27,7 @@
   <link rel="shortcut icon" type="image/png" href="<?= e(base_url('assets/img/favicon.png')) ?>">
   <?php
   $pwaContexto = 'painel';
-$pwaNomeSistema = (string) ($configuration['app_name'] ?: 'Map-OS');
+$pwaNomeSistema = (string) ($configuration['app_name'] ?: 'Magestá Digital');
 include APPPATH . 'views/tema/pwa.php';
 ?>
   <script src="<?= e(assetUrl('assets/js/tema.js')) ?>"></script>
