@@ -65,7 +65,7 @@ foreach ($campos as $nome => $def) {
 <div class="flex max-w-4xl flex-col gap-4 pt-2 pb-8" <?= js_module('configuracoes/configurar') ?>>
     <header>
         <h1 class="font-display text-heading-xl text-text">Configurações</h1>
-        <p class="text-caption text-muted">Preferências do Map-OS para todos os usuários.</p>
+        <p class="text-caption text-muted">Preferências da Magestá Digital para todos os usuários.</p>
     </header>
 
     <?= component('tabs', ['label' => 'Seções das configurações', 'items' => $abas]) ?>
@@ -88,7 +88,7 @@ foreach ($campos as $nome => $def) {
             </div>
         </section>
         <section class="<?= e($caixa) ?>" aria-labelledby="secao-mapos">
-            <h2 id="secao-mapos" class="text-heading-sm text-text">Map-OS</h2>
+            <h2 id="secao-mapos" class="text-heading-sm text-text">Magestá Digital</h2>
             <p class="mt-1 text-caption text-muted">Consulta a última release do GitHub, mostra o que mudou e, se você confirmar, substitui os arquivos depois de conferir o SHA256 do zip. O <code>.env</code> e os uploads não são alterados.</p>
             <div class="mt-4">
                 <?= component('button', ['label' => 'Verificar atualização', 'icon' => 'download', 'variant' => 'outline', 'href' => site_url('mapos/atualizacao')]) ?>
@@ -104,7 +104,7 @@ foreach ($campos as $nome => $def) {
             <?php if ($aba === 'api') { ?>
                 <section class="<?= e($caixa) ?>" aria-labelledby="secao-api-url">
                     <h2 id="secao-api-url" class="text-heading-sm text-text">Endereço da API</h2>
-                    <p class="mt-1 mb-4 text-caption text-muted">Informe no aplicativo do Map-OS. Só responde com a API ligada. A documentação de todas as rotas fica em <?= component('link', ['label' => site_url('api/docs'), 'href' => site_url('api/docs'), 'attrs' => ['target' => '_blank', 'rel' => 'noopener']]) ?>.</p>
+                    <p class="mt-1 mb-4 text-caption text-muted">Informe no aplicativo da Magestá Digital. Só responde com a API ligada. A documentação de todas as rotas fica em <?= component('link', ['label' => site_url('api/docs'), 'href' => site_url('api/docs'), 'attrs' => ['target' => '_blank', 'rel' => 'noopener']]) ?>.</p>
                     <div class="flex flex-col gap-3 sm:flex-row sm:items-end">
                         <div class="min-w-0 flex-1">
                             <?= component('input', ['name' => 'api_url_base', 'id' => 'config-api-url', 'label' => 'URL base', 'value' => site_url('api/v2'), 'readonly' => true, 'class' => 'font-mono text-caption']) ?>
