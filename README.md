@@ -1,5 +1,5 @@
 
-![MapOS](https://raw.githubusercontent.com/RamonSilva20/mapos/master/assets/img/logo.png)
+![Magestá Digital](https://raw.githubusercontent.com/RamonSilva20/mapos/master/assets/img/logo.png)
 
 ![version](https://img.shields.io/badge/version-6.0.0--rc.1-blue.svg?longCache=true&style=flat-square)
 ![license](https://img.shields.io/badge/license-Apache-green.svg?longCache=true&style=flat-square)
@@ -9,13 +9,13 @@
 ### Contato: contato@mapos.com.br
 ### [Feedback](https://github.com/RamonSilva20/mapos/discussions) - Vote ou sugira melhorias
 
-![Painel do Map-OS v5, modo claro](docs/dashboard.png)
+![Painel da Magestá Digital, modo claro](docs/dashboard.png)
 
-![Painel do Map-OS v5, modo escuro](docs/dashboard-escuro.png)
+![Painel da Magestá Digital, modo escuro](docs/dashboard-escuro.png)
 
-### Apoie o Projeto Map-OS - Doações
+### Apoie o Projeto Magestá Digital - Doações
 
-O **Map-OS** é um projeto open source mantido com muito esforço, dedicação e tempo.
+O **Magestá Digital** é um projeto open source mantido com muito esforço, dedicação e tempo.
 Se ele te ajuda no dia a dia, considere apoiar o desenvolvimento para que o sistema continue evoluindo, recebendo melhorias, correções e novos recursos.
 
 Você pode contribuir de forma simples e segura pelo link abaixo:
@@ -23,22 +23,22 @@ Você pode contribuir de forma simples e segura pelo link abaixo:
 **Faça uma doação:** https://donate.mapos.com.br
 
 Toda contribuição, independente do valor, faz a diferença.
-Obrigado por apoiar o Map-OS!
+Obrigado por apoiar o Magestá Digital!
 
 ### Comunidade no WhatsApp
 
-Participe da comunidade oficial do **Map-OS** no WhatsApp para tirar dúvidas, trocar experiências e acompanhar novidades do projeto:
+Participe da comunidade oficial do **Magestá Digital** no WhatsApp para tirar dúvidas, trocar experiências e acompanhar novidades do projeto:
 
 **Entre na comunidade:**
 https://chat.whatsapp.com/GVSg8tPQzXy0grfYpRfQps
 
 ### Manutenção do Projeto
 
-O **Map-OS** é um projeto de código aberto **mantido e desenvolvido pela empresa [MountBit](https://mountbit.com.br)**, responsável pela sua evolução contínua, correções e apoio à comunidade.
+O **Magestá Digital** é um projeto de código aberto **mantido e desenvolvido pela empresa [MountBit](https://mountbit.com.br)**, responsável pela sua evolução contínua, correções e apoio à comunidade.
 
 ### Contribuindo
 
-Quer ajudar a melhorar o Map-OS? Leia o **[Guia de Contribuição](CONTRIBUTING.md)** para saber como preparar o ambiente de desenvolvimento, o padrão de código adotado e como abrir um Pull Request.
+Quer ajudar a melhorar o Magestá Digital? Leia o **[Guia de Contribuição](CONTRIBUTING.md)** para saber como preparar o ambiente de desenvolvimento, o padrão de código adotado e como abrir um Pull Request.
 
 ### SYSGO - Hospedagem Parceira
 Acesse seu MAP-OS de qualquer lugar com a SYSGO, a solução de hospedagem pensada para quem busca praticidade, segurança e estabilidade.
@@ -54,7 +54,7 @@ Solicite seu acesso agora: [Fale com um Especialista!](https://wa.me/sysgo)
 1. Faça o download do pacote da release (`vX.Y.Z-release.zip`, que já traz o `application/vendor`) ou clone o repositório.
 2. Extraia o pacote e copie para seu webserver.
 3. Se instalou pelo código-fonte (e não pelo zip da release), rode o comando `composer install --no-dev` a partir da raiz do projeto.
-4. Acesse sua URL e inicie a instalação, é bem simples, basta preencher as informações no assistente de instalação **MAPOS** (inclusive a pasta dos anexos, o `STORAGE_PATH`, que deve ficar fora da pasta pública). O instalador cria o banco, aplica as atualizações do banco de dados e grava o `application/.env` só para o dono do arquivo. Se não conseguir aplicar as atualizações, a tela final avisa e o painel mostra o aviso até você usar `Atualizar banco de dados` (Configurações > Sistema) ou rodar `php index.php tools migrate`. Terminada a instalação, o instalador se bloqueia sozinho (`install/instalado.lock` e `application/.env`), mas **apague a pasta `install`** do servidor.
+4. Acesse sua URL e inicie a instalação, é bem simples, basta preencher as informações no assistente de instalação **Magestá Digital** (inclusive a pasta dos anexos, o `STORAGE_PATH`, que deve ficar fora da pasta pública). O instalador cria o banco, aplica as atualizações do banco de dados e grava o `application/.env` só para o dono do arquivo. Se não conseguir aplicar as atualizações, a tela final avisa e o painel mostra o aviso até você usar `Atualizar banco de dados` (Configurações > Sistema) ou rodar `php index.php tools migrate`. Terminada a instalação, o instalador se bloqueia sozinho (`install/instalado.lock` e `application/.env`), mas **apague a pasta `install`** do servidor.
 5. Proteja o servidor web (veja [Segurança do servidor](#segurança-do-servidor)): `application/` não pode ser acessível pela URL, e `STORAGE_PATH` deve apontar para uma pasta fora da pasta pública.
 6. Configure o email de envio em Configurações > Sistema > E-mail .
 7. Configurar cron jobs para envio de e-mail:
@@ -95,13 +95,13 @@ URL: http://localhost:8000/
 Tutorial Instalação: [https://youtu.be/NgXzzBB_2bM?si=FS_R2xq_W0Jnfn33](https://www.youtube.com/watch?v=aZE-LW_YOE4)
 #### Windows 10/11
 1. Execute o Prompt de Comando ou PowerShell como Administrador;
-2. Execute o comando: `PowerShell -command "& { iwr https://raw.githubusercontent.com/RamonSilva20/mapos/master/install.bat -OutFile MapOS_Install.bat }; .\MapOS_Install.bat"`
+2. Execute o comando: `PowerShell -command "& { iwr https://raw.githubusercontent.com/RamonSilva20/mapos/master/install.bat -OutFile Magestá Digital_Install.bat }; .\Magestá Digital_Install.bat"`
 3. Siga as instrunções na tela.
 
 #### Linux (Ubuntu/Debian)
 1. Abra o Terminal ou acesse seu servidor via SSH;
 2. Eleve o privilégio aplicando `sudo su` (Recomendado);
-3. Execute o comando: `curl -o MapOS_Install.sh -L https://raw.githubusercontent.com/RamonSilva20/mapos/master/install.sh && chmod +x MapOS_Install.sh && ./MapOS_Install.sh`
+3. Execute o comando: `curl -o Magestá Digital_Install.sh -L https://raw.githubusercontent.com/RamonSilva20/mapos/master/install.sh && chmod +x Magestá Digital_Install.sh && ./Magestá Digital_Install.sh`
 4. Siga as instruções na tela.
 
 ### Segurança do servidor
@@ -113,16 +113,16 @@ Tutorial Instalação: [https://youtu.be/NgXzzBB_2bM?si=FS_R2xq_W0Jnfn33](https:
 
 ### Atualização da 4.x para a v5
 
-A v5 troca a interface, o armazenamento de arquivos e a autenticação, e exige PHP >= 8.5. **Siga o guia [Migração do Map-OS 4.x para a v5](docs/migracao-4x-para-5.md)**: backup, variáveis novas do `.env`, `STORAGE_PATH`, migrations, configuração do servidor web, o que muda para quem personalizou o painel ou usa a API, e como voltar atrás.
+A v5 troca a interface, o armazenamento de arquivos e a autenticação, e exige PHP >= 8.5. **Siga o guia [Migração do Magestá Digital 4.x para a v5](docs/migracao-4x-para-5.md)**: backup, variáveis novas do `.env`, `STORAGE_PATH`, migrations, configuração do servidor web, o que muda para quem personalizou o painel ou usa a API, e como voltar atrás.
 
 ### Atualização da 5.x para a v6
 
 Quem está na 5.x atualiza em duas etapas:
 
 1. Atualize primeiro para a **5.3.3**, a última da série 5. Ela traz a trava do atualizador: ao subir de versão principal, a atualização pelo painel exige confirmação. As versões anteriores não têm essa trava.
-2. Depois siga o guia **[Migração do Map-OS 5.x para a v6](docs/migracao-5x-para-6.md)**: backup, variáveis do `.env`, migration e o que muda para quem usa a API.
+2. Depois siga o guia **[Migração do Magestá Digital 5.x para a v6](docs/migracao-5x-para-6.md)**: backup, variáveis do `.env`, migration e o que muda para quem usa a API.
 
-A mudança que quebra compatibilidade é a **API v1 (`/api/v1`) removida**, substituída pela API v2 (`/api/v2`). O aplicativo oficial do Map-OS já tem versão para a API v2; integrações próprias precisam ser migradas antes da atualização.
+A mudança que quebra compatibilidade é a **API v1 (`/api/v1`) removida**, substituída pela API v2 (`/api/v2`). O aplicativo oficial do Magestá Digital já tem versão para a API v2; integrações próprias precisam ser migradas antes da atualização.
 
 Pelo painel (Configurações > Atualizar), a atualização para a 6.x só segue depois de marcar a confirmação "Li o guia de migração, fiz o backup e quero atualizar para a…".
 
@@ -155,12 +155,12 @@ Quem está na 5.x e atualiza pelo painel passa pela **confirmação de versão p
 ### Suporte das versões
 | Versão | Branch | Situação | Suporte |
 | --- | --- | --- | --- |
-| Map-OS em Laravel | — | Em desenvolvimento | Sem data de lançamento |
+| Magestá Digital em Laravel | — | Em desenvolvimento | Sem data de lançamento |
 | 6.x (atual) | `master` | Ativa: novidades e correções | Suporte ativo até a versão em Laravel sair; segurança por mais 12 meses depois |
 | 5.x | `5.x` | Manutenção: correções e segurança | Correções por 3 meses depois da 6.0.0; segurança por 12 meses depois da 6.0.0 |
 | 4.x | `4.x` | Só segurança | Até 30/04/2027 |
 
-Quem está na 5.x deve atualizar pelo [guia da 5.x para a v6](docs/migracao-5x-para-6.md). Quem está na 4.x deve migrar pelo [guia de migração](docs/migracao-4x-para-5.md). O botão "Atualizar Mapos" da 4.55.5 segue o branch `4.x` e não instala a v5.
+Quem está na 5.x deve atualizar pelo [guia da 5.x para a v6](docs/migracao-5x-para-6.md). Quem está na 4.x deve migrar pelo [guia de migração](docs/migracao-4x-para-5.md). O botão "Atualizar Magestá Digital" da 4.55.5 segue o branch `4.x` e não instala a v5.
 
 ### Comandos de terminal
 
@@ -177,7 +177,7 @@ Para listar todos os comandos de terminal disponíveis, basta executar o comando
 * PHP >= 8.5, com as extensões `curl`, `gd`, `mysqli`, `zip`, `mbstring`, `dom`, `xml`, `zlib`, `iconv`, `json`, `openssl` e `fileinfo` (o instalador confere todas)
 * MySQL >= 5.7 ou >= 8.0 (ou MariaDB)
 * Composer >= 2, só para instalar pelo código-fonte (o zip da release já traz o `application/vendor`)
-* Node >= 22, só para quem altera views, CSS ou bibliotecas de JavaScript (veja o [Guia de Contribuição](CONTRIBUTING.md)); instalar o Map-OS nunca exige Node
+* Node >= 22, só para quem altera views, CSS ou bibliotecas de JavaScript (veja o [Guia de Contribuição](CONTRIBUTING.md)); instalar o Magestá Digital nunca exige Node
 
 ### Documentação
 * [Migração da 4.x para a v5](docs/migracao-4x-para-5.md)
