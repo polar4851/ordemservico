@@ -1,7 +1,7 @@
 {
-  "name": "mapos",
+  "name": "magesta-digital",
   "private": true,
-  "description": "Assets do Map-OS: Tailwind CSS e bibliotecas de JavaScript",
+  "description": "Assets da Magestá Digital: Tailwind CSS e bibliotecas de JavaScript",
   "license": "Apache-2.0",
   "engines": {
     "node": ">=22"
