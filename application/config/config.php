@@ -12,7 +12,7 @@ $config['app_version'] = '6.0.0-rc.1';
 /**
  * Nome do sistema
  */
-$config['app_name'] = $_ENV['APP_NAME'] ?? 'Map-OS';
+$config['app_name'] = $_ENV['APP_NAME'] ?? 'Magestá Digital';
 
 /**
  * Descrição do sistema
