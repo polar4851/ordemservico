@@ -28,4 +28,4 @@ $pwaUrlSw = site_url('pwa/sw') . '?v=' . rawurlencode((string) config_item('app_
 <link rel="apple-touch-icon" href="<?= e(base_url(PWA_PASTA . 'apple-touch-icon.png')) ?>">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="<?= e($pwaContexto === 'painel' ? (trim((string) ($pwaNomeSistema ?? '')) ?: 'Map-OS') : 'Área do cliente') ?>">
+<meta name="apple-mobile-web-app-title" content="<?= e($pwaContexto === 'painel' ? (trim((string) ($pwaNomeSistema ?? '')) ?: 'Magestá Digital') : 'Área do cliente') ?>">
