@@ -24,7 +24,7 @@
  *
  * @var array{titulo: string, secundaria?: array, pwa?: 'painel'|'cliente'|false} $entrada
  */
-$nomeSistema = (string) ($this->config->item('app_name') ?: 'Map-OS');
+$nomeSistema = (string) ($this->config->item('app_name') ?: 'Magestá Digital');
 ?><!doctype html>
 <html lang="pt-br" class="scheme-dark">
 <head>
